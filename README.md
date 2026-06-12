@@ -28,12 +28,12 @@ Built event-driven workflows and background processing for real-time automation 
 
 💼 Experience
 
-GenAI & Backend Engineer Intern — Akiyam Solutions Pvt. Ltd.|Apr 2026 – Present
+GenAI & Backend Engineer Intern — Akiyam Solutions Pvt. Ltd. | Apr 2026 – Present
 • Building backend systems and AI-driven automation workflows using Python and FastAPI  
 • Developing and integrating APIs for LLM-based applications and agentic systems  
 • Working on prompt engineering and workflow orchestration for internal AI tools  
 
-AI & Backend Intern — Neosharks Solutions Pvt. Ltd.|June 2025 – October 2025
+AI & Backend Intern — Neosharks Solutions Pvt. Ltd. | June 2025 – October 2025
 • Improved backend reliability and system observability through debugging and alerting systems  
 • Contributed to architectural discussions in distributed backend systems  
 • Assisted in improving performance and cost efficiency of core services  
